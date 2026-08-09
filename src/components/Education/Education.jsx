@@ -1,11 +1,12 @@
 import "./Education.scss";
+import { assetUrl } from "../../utils/assets";
 
 const Education = () => (
   <div className="education-container">
     <section className="education-entry">
       <div className="education-image-wrapper">
         <img
-          src="/images/education-school.png"
+          src={assetUrl("/images/education-school.png")}
           alt="Hooghly Collegiate School campus"
           className="education-image"
         />
@@ -64,7 +65,7 @@ const Education = () => (
     <section className="education-entry">
       <div className="education-image-wrapper">
         <img
-          src="/images/education-college.jpg"
+          src={assetUrl("/images/education-college.jpg")}
           alt="IIEST Shibpur entrance"
           className="education-image"
         />

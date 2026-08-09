@@ -1,22 +1,23 @@
 import { Howl, Howler } from "howler";
 import { useAudioStore } from "../Experience/stores/audioStore";
+import { assetUrl } from "./assets";
 
 // Create sound instances
 const sounds = {
   buttonClick: new Howl({
-    src: ["/audio/sfx/ButtonClick.mp3", "/audio/sfx/ButtonClick.ogg"],
+    src: [assetUrl("/audio/sfx/ButtonClick.mp3"), assetUrl("/audio/sfx/ButtonClick.ogg")],
     volume: 1.0,
   }),
   doorOpening: new Howl({
-    src: ["/audio/sfx/DoorOpening.mp3", "/audio/sfx/DoorOpening.ogg"],
+    src: [assetUrl("/audio/sfx/DoorOpening.mp3"), assetUrl("/audio/sfx/DoorOpening.ogg")],
     volume: 0.4,
   }),
   doorClosing: new Howl({
-    src: ["/audio/sfx/DoorClosing.mp3", "/audio/sfx/DoorClosing.ogg"],
+    src: [assetUrl("/audio/sfx/DoorClosing.mp3"), assetUrl("/audio/sfx/DoorClosing.ogg")],
     volume: 0.4,
   }),
   backgroundMusic: new Howl({
-    src: ["/audio/music/Sweden.mp3", "/audio/music/Sweden.ogg"],
+    src: [assetUrl("/audio/music/Sweden.mp3"), assetUrl("/audio/music/Sweden.ogg")],
     loop: true,
     html5: true,
     volume: 0.55,

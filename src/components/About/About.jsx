@@ -1,4 +1,5 @@
 import "./About.scss";
+import { assetUrl } from "../../utils/assets";
 
 const About = () => (
   <article className="about-container">
@@ -6,7 +7,7 @@ const About = () => (
       <figure className="about-portrait-card">
         <div className="about-portrait-frame">
           <img
-            src="/images/about-niladri.png"
+            src={assetUrl("/images/about-niladri.png")}
             alt="Niladri Singha"
             className="about-portrait"
           />

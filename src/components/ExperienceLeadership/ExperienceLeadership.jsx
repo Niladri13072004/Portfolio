@@ -1,4 +1,5 @@
 import "./ExperienceLeadership.scss";
+import { assetUrl } from "../../utils/assets";
 
 const leadershipRoles = [
   {
@@ -6,7 +7,7 @@ const leadershipRoles = [
     role: "Member",
     description:
       "Contribute to coding practice sessions and peer-learning activities, collaborating with fellow students to strengthen problem-solving and competitive programming skills.",
-    image: "/images/experience-leadership/codeiiest.png",
+    image: assetUrl("/images/experience-leadership/codeiiest.png"),
     imageAlt: "CodeIIEST logo",
   },
   {
@@ -14,7 +15,7 @@ const leadershipRoles = [
     role: "Competitive Programming Team",
     description:
       "Actively participate in coding contests, discussions, and problem-solving activities, learning alongside a community of developers and competitive programmers.",
-    image: "/images/experience-leadership/gdg-on-campus.png",
+    image: assetUrl("/images/experience-leadership/gdg-on-campus.png"),
     imageAlt: "Google Developer Group IIEST Shibpur logo",
   },
   {
@@ -22,7 +23,7 @@ const leadershipRoles = [
     role: "Organizing Committee",
     description:
       "Contribute to organizing and coordinating college activities, gaining hands-on experience in teamwork, communication, planning, and execution.",
-    image: "/images/experience-leadership/rebeca-2026.png",
+    image: assetUrl("/images/experience-leadership/rebeca-2026.png"),
     imageAlt: "REBECA 2026 logo",
   },
 ];

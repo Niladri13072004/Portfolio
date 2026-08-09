@@ -9,6 +9,8 @@ import { useEffect, useMemo, useState } from "react";
 import * as THREE from "three";
 import { Text, useTexture } from "@react-three/drei";
 import { useGLTFWithKTX2 } from "../utils/useGLTFWithKTX2";
+import { assetUrl } from "../../utils/assets";
+import minecraftBoldFont from "../../assets/fonts/Minecraft-Bold.woff";
 
 import { useModalStore } from "../stores/modalStore";
 
@@ -150,7 +152,7 @@ const FrameLabel = ({ position, children, brightness }) => (
     </mesh>
     <Text
       position={[position[0], position[1], position[2] + 0.004]}
-      font="/fonts/Minecraft-Bold.woff"
+      font={minecraftBoldFont}
       fontSize={0.05}
       color="#111111"
       anchorX="center"
@@ -175,15 +177,15 @@ export default function Model({ progress = 0, pulseIntensity = 0, ...props }) {
     connectTexture,
     whatsNextTexture,
   ] = useTexture([
-    "/images/education-school.png",
-    "/images/education-college.jpg",
-    "/images/skills-frame.png",
-    "/images/projects-frame.png",
-    "/images/achievements-frame.png",
-    "/images/about-niladri.png",
-    "/images/experience-leadership/experience-showcase.png",
-    "/images/experience-leadership/connect-showcase.png",
-    "/images/whats-next-showcase.png",
+    assetUrl("/images/education-school.png"),
+    assetUrl("/images/education-college.jpg"),
+    assetUrl("/images/skills-frame.png"),
+    assetUrl("/images/projects-frame.png"),
+    assetUrl("/images/achievements-frame.png"),
+    assetUrl("/images/about-niladri.png"),
+    assetUrl("/images/experience-leadership/experience-showcase.png"),
+    assetUrl("/images/experience-leadership/connect-showcase.png"),
+    assetUrl("/images/whats-next-showcase.png"),
   ]);
   const [hoveredMesh, setHoveredMesh] = useState(null);
   const { openModal } = useModalStore();
@@ -338,7 +340,7 @@ export default function Model({ progress = 0, pulseIntensity = 0, ...props }) {
       />
       <Text
         position={[-9.04, 70.356, -4.104]}
-        font="/fonts/Minecraft-Bold.woff"
+        font={minecraftBoldFont}
         fontSize={0.105}
         color="#111111"
         anchorX="center"

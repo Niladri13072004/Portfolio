@@ -1,4 +1,5 @@
 import "./Project.scss";
+import { assetUrl } from "../../utils/assets";
 
 const portfolioProjects = [
   {
@@ -16,7 +17,7 @@ const portfolioProjects = [
       "InstancedMesh",
       "Tailwind CSS 4",
     ],
-    imageUrl: "/images/projects/seatline-kolkata.png",
+    imageUrl: assetUrl("/images/projects/seatline-kolkata.png"),
     liveUrl: "https://seatline.cityofjoy.workers.dev",
   },
   {
@@ -33,7 +34,7 @@ const portfolioProjects = [
       "InstancedMesh",
       "Tailwind CSS 4",
     ],
-    imageUrl: "/images/projects/spirit-rush.png",
+    imageUrl: assetUrl("/images/projects/spirit-rush.png"),
     liveUrl: "https://apexformularacing.com/",
   },
   {
@@ -42,7 +43,7 @@ const portfolioProjects = [
       "A 3D skating experience built in The Sandbox with four distinct modes: Score Attack, Colour Mode, Free Skate, and Leaderboard. Players can explore the environment, chase high scores, and compete for the top spot across different gameplay mechanics.",
     ],
     technologies: ["The Sandbox Game Maker", "Game Maker Logic", "WebGL", "GLB"],
-    imageUrl: "/images/projects/skating-game.png",
+    imageUrl: assetUrl("/images/projects/skating-game.png"),
     liveUrl:
       "https://studio.sandbox.game/play/0ab9fde7-b8e3-419a-8bf7-7b9c971d6232",
   },
@@ -52,7 +53,7 @@ const portfolioProjects = [
       "A modern digital agency website showcasing AI-focused product design, UX/UI, branding, and digital experiences. It presents services, client work, design philosophy, case studies, and an end-to-end process spanning strategy, research, prototyping, visual design, and production delivery.",
     ],
     technologies: ["HTML", "CSS", "JavaScript"],
-    imageUrl: "/images/projects/aura-creative-agency.png",
+    imageUrl: assetUrl("/images/projects/aura-creative-agency.png"),
     liveUrl: "https://niladri13072004.github.io/Aura-Creative-Agency/",
   },
   {
@@ -61,7 +62,7 @@ const portfolioProjects = [
       "A digital design and technology studio website for presenting websites, apps, branding, and AI-powered solutions. It highlights services, recent and awarded work, and a product approach centered on smart interactions, polished UX, and strong visual design.",
     ],
     technologies: ["HTML", "CSS", "JavaScript"],
-    imageUrl: "/images/projects/kalpa-studio.png",
+    imageUrl: assetUrl("/images/projects/kalpa-studio.png"),
     liveUrl: "https://niladri13072004.github.io/The-Kalpa-Studio/",
   },
   {
@@ -70,7 +71,7 @@ const portfolioProjects = [
       "A modern golf club website showcasing Ananda Golf Club's facilities, experiences, and services. Immersive visuals and interactive sections introduce the Toptracer range, lessons, adventure golf, cafe, events, and booking options before visitors arrive.",
     ],
     technologies: ["HTML", "CSS", "JavaScript"],
-    imageUrl: "/images/projects/ananda-golf-club.png",
+    imageUrl: assetUrl("/images/projects/ananda-golf-club.png"),
     liveUrl: "https://niladri13072004.github.io/Ananda-Golf-Club/",
   },
   {
@@ -79,7 +80,7 @@ const portfolioProjects = [
       "A fast-paced typing shooter where accuracy and speed directly control gameplay. Players type words carried by incoming enemies before they reach the player, while dynamic spawning, character matching, score progression, and continuous updates create an arcade-style typing challenge.",
     ],
     technologies: ["HTML", "CSS", "JavaScript"],
-    imageUrl: "/images/projects/typing-shooter.png",
+    imageUrl: assetUrl("/images/projects/typing-shooter.png"),
     liveUrl: "https://niladri13072004.github.io/Typing-shooter-game/",
   },
   {
@@ -89,7 +90,7 @@ const portfolioProjects = [
       "The backend uses structured REST APIs, authentication, redirect tracking, caching considerations, and scalable data-management patterns.",
     ],
     technologies: ["React", "Node.js", "Express.js", "MongoDB", "JWT"],
-    imageUrl: "/images/projects/url-shortener.png",
+    imageUrl: assetUrl("/images/projects/url-shortener.png"),
     liveUrl: "https://url-shortener-rho-rust.vercel.app/",
   },
   {
@@ -108,7 +109,7 @@ const portfolioProjects = [
       "Gradio",
       "LLMs",
     ],
-    imageUrl: "/images/projects/rag-application.png",
+    imageUrl: assetUrl("/images/projects/rag-application.png"),
     liveUrl: "https://adv-rag-production-c7f4.up.railway.app/",
   },
   {
@@ -128,7 +129,7 @@ const portfolioProjects = [
       "Expo Router",
       "NativeWind",
     ],
-    imageUrl: "/images/projects/localpulse.png",
+    imageUrl: assetUrl("/images/projects/localpulse.png"),
     liveUrl:
       "https://expo.dev/accounts/niladri_singha_2004/projects/localpulse/builds/f7452338-e98e-4d43-bdd2-5dc17b3d349b",
     portrait: true,

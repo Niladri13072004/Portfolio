@@ -3,6 +3,7 @@ import { React, Suspense, useState, useRef } from "react";
 import * as THREE from "three";
 import { useFrame } from "@react-three/fiber";
 import { Environment } from "@react-three/drei";
+import { assetUrl } from "../utils/assets";
 
 import House from "./models/HouseT";
 import BackGrass from "./models/BackGrassT";
@@ -202,12 +203,12 @@ const Scene = ({
         background={true}
         backgroundRotation={[0, Math.PI / 2, 0]}
         files={[
-          "/cubemap/px.webp",
-          "/cubemap/nx.webp",
-          "/cubemap/py.webp",
-          "/cubemap/ny.webp",
-          "/cubemap/pz.webp",
-          "/cubemap/nz.webp",
+          assetUrl("/cubemap/px.webp"),
+          assetUrl("/cubemap/nx.webp"),
+          assetUrl("/cubemap/py.webp"),
+          assetUrl("/cubemap/ny.webp"),
+          assetUrl("/cubemap/pz.webp"),
+          assetUrl("/cubemap/nz.webp"),
         ]}
       />
       <Suspense fallback={null}>

@@ -1,4 +1,5 @@
 import "./Achievements.scss";
+import { assetUrl } from "../../utils/assets";
 
 const achievements = [
   {
@@ -9,7 +10,7 @@ const achievements = [
     ],
     images: [
       {
-        src: "/images/achievements/leetcode-profile.png",
+        src: assetUrl("/images/achievements/leetcode-profile.png"),
         alt: "LeetCode profile showing a 1956 contest rating and top 3.3% ranking",
       },
     ],
@@ -22,7 +23,7 @@ const achievements = [
     ],
     images: [
       {
-        src: "/images/achievements/leetcode-knight.png",
+        src: assetUrl("/images/achievements/leetcode-knight.png"),
         alt: "LeetCode Knight badge achievement",
       },
     ],
@@ -35,7 +36,7 @@ const achievements = [
     ],
     images: [
       {
-        src: "/images/achievements/weekly-contest-493.png",
+        src: assetUrl("/images/achievements/weekly-contest-493.png"),
         alt: "LeetCode Weekly Contest 493 ranking showing global rank 289",
       },
     ],
@@ -63,7 +64,7 @@ const achievements = [
     ],
     images: [
       {
-        src: "/images/achievements/leetcode-365-days.png",
+        src: assetUrl("/images/achievements/leetcode-365-days.png"),
         alt: "LeetCode 365 Days badge achievement",
       },
     ],
