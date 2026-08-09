@@ -82,7 +82,7 @@ const Education = () => (
         </p>
         <p>
           <span>Study period</span>
-          2024 - 2028 | CGPA: 7.09
+          2024 - 2028
         </p>
       </div>
 
