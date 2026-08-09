@@ -1,0 +1,69 @@
+@use "../../index.scss" as styles;
+
+.education-container {
+  padding: 12px;
+  color: white;
+}
+
+.education-entry + .education-entry {
+  margin-top: 48px;
+}
+
+.education-image-wrapper {
+  width: 100%;
+  height: 360px;
+  overflow: hidden;
+  border: 4px solid styles.$color-base-dark-gray-four;
+  background: styles.$color-base-dark-gray-four;
+
+  @media (max-width: 480px) {
+    height: 240px;
+  }
+}
+
+.education-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.education-section-header {
+  padding: 10px;
+  margin: 16px 0;
+  color: white;
+  background-color: styles.$color-base-dark-gray-two;
+  line-height: 1.35;
+}
+
+.education-facts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin-bottom: 22px;
+
+  @media (max-width: 560px) {
+    grid-template-columns: 1fr;
+  }
+
+  p {
+    padding: 12px;
+    border: 2px solid styles.$color-base-dark-gray-four;
+    background: styles.$color-base-dark-gray-two;
+    line-height: 1.45;
+  }
+
+  span {
+    display: block;
+    margin-bottom: 5px;
+    color: styles.$color-font-primary-yellow;
+  }
+}
+
+.education-copy p {
+  margin-bottom: 22px;
+  line-height: 1.6;
+}
+
+.education-copy strong {
+  color: styles.$color-font-primary-yellow;
+}
